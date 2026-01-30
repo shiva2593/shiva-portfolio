@@ -2,6 +2,7 @@ import React from "react"
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
+import { logos } from "@/lib/logos";
 import "./globals.css";
 
 const _geist = Geist({ subsets: ["latin"] });
@@ -13,8 +14,8 @@ export const metadata: Metadata = {
     "Software Engineering Intern passionate about building scalable web applications and crafting exceptional user experiences.",
   generator: "v0.app",
   icons: {
-    icon: "/apple-icon.png",
-    apple: "/apple-icon.png",
+    icon: logos.main,
+    apple: logos.main,
   },
 };
 

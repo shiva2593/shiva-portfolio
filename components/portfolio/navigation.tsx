@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { logos } from "@/lib/logos";
 
 const navLinks = [
   { name: "Home", href: "#home" },
@@ -52,7 +53,7 @@ export function Navigation() {
           className="flex items-center gap-2 text-xl font-bold text-foreground hover:text-primary transition-colors"
         >
           <Image
-            src="/apple-icon.png"
+            src={logos.main}
             alt="Shiva Prasad logo"
             width={32}
             height={32}
@@ -61,7 +62,7 @@ export function Navigation() {
           />
           <span>
             <span className="text-primary">{"<"}</span>
-            Portfolio
+            Shiva Prasad
             <span className="text-primary">{" />"}</span>
           </span>
         </a>
