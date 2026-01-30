@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -48,11 +49,21 @@ export function Navigation() {
       <div className="mx-auto max-w-6xl px-6 flex items-center justify-between">
         <a
           href="#home"
-          className="text-xl font-bold text-foreground hover:text-primary transition-colors"
+          className="flex items-center gap-2 text-xl font-bold text-foreground hover:text-primary transition-colors"
         >
-          <span className="text-primary">{"<"}</span>
-          Portfolio
-          <span className="text-primary">{" />"}</span>
+          <Image
+            src="/apple-icon.png"
+            alt="Shiva Prasad logo"
+            width={32}
+            height={32}
+            className="rounded-lg"
+            priority
+          />
+          <span>
+            <span className="text-primary">{"<"}</span>
+            Portfolio
+            <span className="text-primary">{" />"}</span>
+          </span>
         </a>
 
         {/* Desktop Navigation */}
